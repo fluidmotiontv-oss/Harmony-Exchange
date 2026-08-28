@@ -1,0 +1,6 @@
+{
+  "name": "Harmony Exchange",
+  "description": "A high-performance live trading exchange with real-time streaming order book, interactive charts, and trade execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
